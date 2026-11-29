@@ -29,7 +29,7 @@ export class Screens {
     ctx.fillStyle = '#ff7a2f'; ctx.font = 'bold 96px sans-serif';
     ctx.fillText('EMBER CLASH', 640, 180);
     ctx.fillStyle = '#ffd23f'; ctx.font = 'bold 26px sans-serif';
-    ctx.fillText('a two-player fighting game on a temple roof at dusk', 640, 224);
+    ctx.fillText('two friends settle it with fists and fire above the old temple', 640, 224);
     ctx.fillStyle = '#fff'; ctx.font = '20px sans-serif';
     ctx.fillText('KIRI, the Ember Dancer (fast, short reach)  vs  BORO, the Temple Warden (slow, long reach)', 640, 268);
     this.buttons = [];
